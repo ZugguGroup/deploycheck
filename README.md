@@ -49,7 +49,7 @@ Just drop this snippet into your IDE's MCP configuration settings (e.g., `claude
   }
 }
 ```
-*(Note: `DEPLOYCHECK_API_KEY` is completely optional! If left blank, DeployCheck safely defaults to Simulation Mode).*
+*(Note: `DEPLOYCHECK_API_KEY` is completely optional! If left blank, DeployCheck safely defaults Mode).*
 
 ### 🌍 Option B: Global Install (Recommended for Power Users)
 Install the CLI permanently on your machine:
