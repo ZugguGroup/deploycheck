@@ -1,0 +1,14 @@
+[
+  {
+    "type": "OUT_OF_MEMORY",
+    "regex": "(OutOfMemoryError|exit code 137|oom[\\s-_]*kill|JavaScript heap out of memory)",
+    "explanation": "Your application crashed because it ran out of memory (OOM). The hosting platform terminated the container runtime.",
+    "suggestedFix": "Increase the memory limit settings in your manifest (e.g. bump mem_limit in docker-compose.yml to 512m)."
+  },
+  {
+    "type": "PORT_CONFLICT",
+    "regex": "(EADDRINUSE|port already in use|address already in use)",
+    "explanation": "The application failed to start because the configured port is already occupied by another running service.",
+    "suggestedFix": "Ensure the port is dynamically assigned (e.g. use process.env.PORT) or choose a different port."
+  }
+]
